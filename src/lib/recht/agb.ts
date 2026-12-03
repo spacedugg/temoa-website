@@ -1,6 +1,5 @@
 /**
- * Allgemeine Geschaeftsbedingungen, wortgleich vom Kunden uebernommen
- * (temoa.de/agb).
+ * Allgemeine Geschaeftsbedingungen der Temoa GmbH (temoa.de/agb).
  *
  * Der Text nennt die Vertragspartnerin durchgaengig „Agentur". Das Wort ist
  * in der Website-Copy verboten, hier steht es aber als Legaldefinition aus
@@ -19,7 +18,7 @@ export const AGB = `
 - 7) Vergütung und Zahlungen
 - 8) Vertragslaufzeit, Projektstart und Kündigung bei Dauerschuldverhältnissen
 - 9) Abbruch vor Projektstart und Kündigung nach Projektstart
-- 10) Nutzungsrechte an Leistungsergebnissen
+- 10) Nutzungsrechte an Leistungsergebnissen und Referenznutzung
 - 11) Einsatz von Technologien, Tools und Künstlicher Intelligenz
 - 12) Vertraulichkeit und Datenschutz
 - 13) Exklusivität und Wettbewerbsverbot
@@ -166,7 +165,7 @@ export const AGB = `
 
 9.3 Zusätzlich ist die Agentur berechtigt, einen pauschalen Schadensersatz in Höhe von 20 % der Restvergütung geltend zu machen.
 
-## 10) Nutzungsrechte an Leistungsergebnissen
+## 10) Nutzungsrechte an Leistungsergebnissen und Referenznutzung
 
 10.1 Die Agentur ist Inhaberin sämtlicher Nutzungs- und Verwertungsrechte an den von ihr im Rahmen des Vertrags mit dem Kunden geschaffenen Leistungs- und Arbeitsergebnissen sowie an den verwendeten und bereitgestellten Inhalten und Informationen, einschließlich Konzepten, (Vor-)Entwürfen, Gestaltungen, Designs, Texten, Grafiken, Videos oder sonstigem Material (nachfolgend "Content"), die – gleich in welcher Form – gegebenenfalls im Zusammenhang mit der Erbringung der Leistungen der Agentur dem Kunden bereitgestellt oder für diesen verwendet werden, soweit nichts anderes vereinbart ist und sich aus den Umständen nichts anderes ergibt.
 
@@ -174,7 +173,11 @@ export const AGB = `
 
 10.3 Der Kunde darf ihm von der Agentur gegebenenfalls im Zusammenhang mit deren Leistungen überlassenen Content lediglich in dem Umfang nutzen und verwerten, der vereinbart oder nach dem Vertragszweck erforderlich ist. Ohne gesonderte Zustimmung der Agentur ist der Kunde darüber hinaus insbesondere nicht berechtigt, ihm überlassenen Content ganz oder teilweise zu bearbeiten, umzugestalten, nachzuahmen, zu vervielfältigen, zu verbreiten oder öffentlich zugänglich zu machen und Nutzungs- und Verwertungsrechte an dem Content ganz oder teilweise zu übertragen oder Dritten einzuräumen.
 
-10.4 Die Agentur darf den Content zur Eigenwerbung und als Referenz verwenden, soweit dies nicht ausdrücklich ausgeschlossen ist.
+10.4 Die Agentur darf von ihr für den Kunden erstellte oder bearbeitete Produktbilder, Listing-Inhalte, A+ Content und Brand-Store-Inhalte als Arbeitsbeispiele für ihre Eigenwerbung verwenden, wenn diese Inhalte mit Zustimmung des Kunden bereits öffentlich auf Amazon zugänglich sind. Zulässige Medien sind Websites der Agentur, soziale Medien, Präsentationen, Newsletter, digitale und gedruckte Anzeigen sowie gedruckte Vertriebsunterlagen wie Broschüren und Print-Mailings. Soweit der Kunde über die hierfür erforderlichen Rechte verfügt, räumt er der Agentur für diese Zwecke ein einfaches, unentgeltliches Recht zur Vervielfältigung, Verbreitung und öffentlichen Zugänglichmachung ein. Die Agentur darf den Kunden- oder Markennamen zur sachlichen Zuordnung des Arbeitsbeispiels nennen, soweit der Kunde hierzu berechtigen kann. Rechte Dritter bleiben unberührt.
+
+10.5 Die Agentur darf in den in Ziffer 10.4 genannten Medien belegbare relative Veränderungen von Kennzahlen veröffentlichen, zu denen ihre Leistungen beigetragen haben, etwa eine Halbierung des Anteils der Werbekosten am gemessenen Werbeumsatz (ACoS). Die Darstellung muss sachlich zutreffend sein und den relevanten Vergleichszeitraum oder die Vergleichsgrundlage verständlich machen. Ist der Kunde oder die Marke unmittelbar oder mittelbar erkennbar, etwa über Namen, Produktbilder oder die Kombination mit anderen Angaben, ist vor der Veröffentlichung eine ausdrückliche Freigabe des Kunden in Textform (z. B. per E-Mail) erforderlich. Die Freigabe erfasst die konkrete Darstellung und die vorgesehenen Medien. Eine Wiederverwendung innerhalb dieses Freigabeumfangs ist zulässig.
+
+10.6 Ausgeschlossen sind die Veröffentlichung von absoluten Kundenkennzahlen, konkreten Ausgangs- und Endwerten, internen Berichten, sonstigen vertraulichen Kundeninformationen und Geschäftsgeheimnissen. Dies gilt auch für relative Angaben, aus denen sich solche Informationen ableiten lassen. Abweichende Individualvereinbarungen gehen vor. Die Referenznutzung nach Ziffern 10.4 und 10.5 ist auch nach Vertragsende zulässig. Der Kunde kann ihr aus berechtigtem Grund in Textform für die Zukunft widersprechen. Ab Zugang des begründeten Widerspruchs stellt die Agentur die weitere Verbreitung ein und entfernt betroffene Inhalte aus den von ihr kontrollierten digitalen Medien unverzüglich.
 
 ## 11) Einsatz von Technologien, Tools und Künstlicher Intelligenz
 
@@ -184,7 +187,7 @@ export const AGB = `
 
 ## 12) Vertraulichkeit und Datenschutz
 
-12.1 Die Agentur wird die im Rahmen ihrer Leistungen über den Kunden erlangten Informationen, insbesondere solche Informationen, die private oder betriebliche Belange betreffen, vertraulich behandeln und nicht an Dritte weitergeben, soweit dies nicht zur Erfüllung ihrer eigenen vertraglichen Pflichten gegenüber dem Kunden erforderlich ist.
+12.1 Die Agentur wird die im Rahmen ihrer Leistungen über den Kunden erlangten Informationen, insbesondere solche Informationen, die private oder betriebliche Belange betreffen, vertraulich behandeln und nicht an Dritte weitergeben, soweit dies nicht zur Erfüllung ihrer eigenen vertraglichen Pflichten gegenüber dem Kunden erforderlich ist. Die auf Ziffern 10.4 bis 10.6 beschränkte Referenznutzung bleibt zulässig.
 
 12.2 Soweit die Agentur im Rahmen der Vertragserfüllung personenbezogene Daten im Auftrag des Kunden verarbeitet, schließen die Parteien ergänzend eine gesonderte Auftragsverarbeitungsvereinbarung (AVV) gemäß Artikel 28 der EU-Datenschutz-Grundverordnung (DSGVO) und gegebenenfalls sonstige Datenschutzvereinbarungen, soweit dies aus datenschutzrechtlicher Sicht erforderlich ist.
 
