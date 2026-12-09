@@ -9,7 +9,7 @@ import type { Woerterbuch } from "@/lib/woerter";
 /* Cal.com inline embed. Set the real booking link in CAL_LINK (e.g.
    "temoa/potenzialanalyse"); until then a styled scheduler placeholder
    is shown so the page is complete and on-brand. */
-const CAL_LINK = "temoa-clemens/temoa-strategiegesprach";
+const CAL_LINK = "clemensmichaelis/temoa-strategiegesprach";
 
 /**
  * Der Kalender, hinter der Einwilligung.
